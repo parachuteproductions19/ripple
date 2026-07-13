@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official support and privacy information for Ripple, a minimalist physics puzzle game.">
+  <title>Ripple — Support &amp; Privacy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #05070a;
+      color: #f7fbff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(42, 153, 255, 0.2), transparent 32%),
+        #05070a;
+    }
+
+    main {
+      width: min(100%, 680px);
+      text-align: center;
+    }
+
+    .ripple {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 28px;
+      border: 2px solid rgba(137, 191, 255, 0.85);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 14px rgba(137, 191, 255, 0.12),
+        0 0 0 28px rgba(137, 191, 255, 0.06);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(42px, 10vw, 72px);
+      letter-spacing: -0.05em;
+    }
+
+    p {
+      max-width: 520px;
+      margin: 18px auto 32px;
+      color: #b7c0ca;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    a {
+      display: block;
+      padding: 16px 18px;
+      border: 1px solid #26313d;
+      border-radius: 14px;
+      color: #f7fbff;
+      text-decoration: none;
+      font-weight: 650;
+      background: rgba(255, 255, 255, 0.04);
+      transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+    }
+
+    a:hover,
+    a:focus-visible {
+      border-color: #89bfff;
+      background: rgba(137, 191, 255, 0.12);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    @media (max-width: 480px) {
+      nav { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      a { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="ripple" aria-hidden="true"></div>
+    <h1>Ripple</h1>
+    <p>A minimalist physics puzzle game. Tap to push. Hold to pull. Find your flow.</p>
+    <nav aria-label="Ripple information">
+      <a href="support.html">Support</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </main>
+</body>
+</html>
